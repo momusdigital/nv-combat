@@ -15,7 +15,7 @@ Fallout 4's combat in Fallout: New Vegas, as an xNVSE plugin: how guns handle, h
 
 ## Download
 
-Two files, both under [Releases](https://github.com/momusdigital/nv-combat/releases): the plugin, and the Animation Builder. The plugin is also on Nexus Mods (the page isn't up yet).
+Two files, both under [Releases](https://github.com/momusdigital/nv-combat/releases): the plugin, and the Animation Builder. The plugin is also on [Nexus Mods](https://www.nexusmods.com/newvegas/mods/101395).
 
 **You need your own Fallout 4.** No game file, animation, model, texture, sound or script of either game is in the downloads or in this repository. The Animation Builder reads your
 copies of both games and makes the animations on your PC. What the source does hold is numbers and structure read from Fallout 4 (settings, weapon values, the shape of its combat decisions).
