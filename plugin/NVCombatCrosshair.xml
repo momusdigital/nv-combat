@@ -1,0 +1,11 @@
+<!-- NV Combat: Fallout 4's crosshair, four bars whose inner ends sit on the cone of fire's edge. Injected into
+     HUDMainMenu by the plugin through JIP LN's InjectUIXML; the plugin places the bars every frame (x, y, width,
+     height, alpha). user5 / user6: the screen's size in the menu's units, read by the plugin. -->
+<rect name="NVCombatCrosshair">
+	<user5><copy src="screen()" trait="width"/></user5>
+	<user6><copy src="screen()" trait="height"/></user6>
+	<image name="l"><filename>Interface\Faders\white.dds</filename><systemcolor>1</systemcolor><alpha>0</alpha><depth>20</depth></image>
+	<image name="r"><filename>Interface\Faders\white.dds</filename><systemcolor>1</systemcolor><alpha>0</alpha><depth>20</depth></image>
+	<image name="t"><filename>Interface\Faders\white.dds</filename><systemcolor>1</systemcolor><alpha>0</alpha><depth>20</depth></image>
+	<image name="b"><filename>Interface\Faders\white.dds</filename><systemcolor>1</systemcolor><alpha>0</alpha><depth>20</depth></image>
+</rect>

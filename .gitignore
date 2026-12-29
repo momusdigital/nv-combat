@@ -1,0 +1,8 @@
+*.dll
+*.exe
+*.kf
+*.hkx
+__pycache__/
+anim/deps/
+work/
+.DS_Store
